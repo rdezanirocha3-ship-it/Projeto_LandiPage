@@ -1,0 +1,436 @@
+/* ==========================================================================
+   CONFIGURAÇÃO DE CORES ULTRA CHAMATIVAS (CYBERPUNK GAMER)
+   ========================================================================== */
+:root {
+    --bg-principal: #070a13;       /* Fundo escuro total gamer */
+    --bg-secundario: #0f1526;      /* Fundo dos cards e formulários */
+    --texto-principal: #ffffff;    /* Texto branco */
+    --texto-mutado: #94a3b8;       /* Texto secundário */
+    
+    /* Cores de Destaque Neon */
+    --cor-primaria: #00f5d4;       /* Ciano Neon */
+    --cor-secundaria: #7209b7;     /* Roxo Elétrico */
+    --cor-acento: #ff007f;         /* Rosa Choque / Magenta */
+    --gradiente: linear-gradient(135deg, #7209b7, #ff007f);
+}
+
+/* ==========================================================================
+   ESTILOS GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-principal);
+    color: var(--texto-principal);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================================================
+   NAVBAR
+   ========================================================================== */
+.navbar {
+    background-color: rgba(7, 10, 19, 0.95);
+    border-bottom: 2px solid var(--cor-acento); /* Linha magenta estilo gamer */
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+    backdrop-filter: blur(10px);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--cor-acento);
+    text-shadow: 0 0 10px var(--cor-acento);
+}
+
+.navbar nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar nav a:hover {
+    color: var(--cor-primaria);
+}
+
+.nav-btn {
+    background: transparent;
+    border: 2px solid var(--cor-primaria);
+    padding: 8px 18px;
+    border-radius: 5px;
+    color: var(--cor-primaria) !important;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: var(--cor-primaria);
+    color: var(--bg-principal) !important;
+    box-shadow: 0 0 15px var(--cor-primaria);
+}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 120px 20px 60px 20px;
+    background: radial-gradient(circle at center, rgba(255, 0, 127, 0.12), transparent 70%);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.wave-title {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.wave-title span {
+    color: var(--cor-primaria);
+    text-shadow: 0 0 12px rgba(0, 245, 212, 0.6);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--texto-mutado);
+    margin-bottom: 40px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* ==========================================================================
+   BOTÕES COMUNS
+   ========================================================================== */
+.cta-button {
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.cta-button.primary {
+    background: var(--gradiente);
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(255, 0, 127, 0.4);
+}
+
+.cta-button.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(255, 0, 127, 0.7);
+}
+
+.cta-button.secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.cta-button.secondary:hover {
+    border-color: var(--cor-primaria);
+    color: var(--cor-primaria);
+    box-shadow: 0 0 15px rgba(0, 245, 212, 0.3);
+}
+
+/* ==========================================================================
+   SEÇÕES GERAIS E EXPERTISES (CARDS)
+   ========================================================================== */
+section {
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.section-header p {
+    color: var(--texto-mutado);
+    font-size: 1.1rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--bg-secundario);
+    padding: 40px 30px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--cor-acento);
+    box-shadow: 0 10px 30px rgba(255, 0, 127, 0.15);
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.card p {
+    color: var(--texto-mutado);
+}
+
+/* ==========================================================================
+   SEÇÃO SLIDER DE IMAGENS (ALINHADO COM OBJECT-FIT)
+   ========================================================================== */
+.slider-section {
+    overflow: hidden;
+}
+
+.slider-container {
+    position: relative;
+    max-width: 800px;
+    height: 450px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 245, 212, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.05);
+    transition: border-color 0.3s ease;
+}
+
+.slider-container:hover {
+    border-color: var(--cor-primaria);
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* Preenche sem distorcer as imagens (1).png */
+    object-position: center;   /* Centraliza o corte da imagem */
+}
+
+/* ==========================================================================
+   SOBRE NÓS
+   ========================================================================== */
+.about-section {
+    background: linear-gradient(90deg, rgba(15, 21, 38, 0.6), rgba(114, 9, 183, 0.1));
+    border-radius: 15px;
+    padding: 80px 40px;
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: var(--cor-primaria);
+}
+
+.about-text p {
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    max-width: 900px;
+}
+
+.about-text strong {
+    color: var(--cor-acento);
+}
+
+/* ==========================================================================
+   FORMULÁRIO DE CONTATO
+   ========================================================================== */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--bg-secundario);
+    padding: 40px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--bg-principal);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    outline: none;
+    border-color: var(--cor-acento);
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.3);
+}
+
+.contact-form button {
+    width: 100%;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   FOOTER E REDES SOCIAIS (EFEITO ONDA NEON)
+   ========================================================================== */
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 40px 20px;
+    background-color: #04060c;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    color: var(--texto-mutado);
+}
+
+.social-media {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--bg-secundario);
+    color: #fff;
+    font-size: 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+                background-color 0.3s, 
+                box-shadow 0.3s, 
+                color 0.3s;
+}
+
+/* Elevação da "onda" */
+.social-icon:hover {
+    transform: translateY(-8px);
+}
+
+.social-icon.facebook:hover {
+    color: #1877f2;
+    border-color: #1877f2;
+    box-shadow: 0 0 15px rgba(24, 119, 242, 0.5);
+}
+
+.social-icon.instagram:hover {
+    color: #fccc63;
+    border-color: #e1306c;
+    box-shadow: 0 0 15px rgba(225, 48, 108, 0.5);
+}
+
+.social-icon.linkedin:hover {
+    color: #0077b5;
+    border-color: #0077b5;
+    box-shadow: 0 0 15px rgba(0, 119, 181, 0.5);
+}
+
+.social-icon.twitter:hover {
+    color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 15px rgba(0, 245, 212, 0.5);
+}
+
+.footer-links a {
+    margin-left: 20px;
+}
+
+.footer-links a:hover {
+    color: var(--cor-primaria);
+}
+
+/* ==========================================================================
+   VLIBRAS ADJUSTMENT
+   ========================================================================== */
+[vw] {
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
